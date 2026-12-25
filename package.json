@@ -1,0 +1,4 @@
+{
+  "name": "patchdeck", "version": "1.0.0", "description": "A local-first unified diff review desk", "private": true,
+  "type": "module", "engines": { "node": ">=20" }, "scripts": { "start": "node server.mjs", "test": "node --test tests/*.test.mjs" }, "license": "MIT"
+}

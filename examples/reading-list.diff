@@ -1,0 +1,51 @@
+diff --git a/src/store.js b/src/store.js
+index 63a1000..9b41000 100644
+--- a/src/store.js
++++ b/src/store.js
+@@ -8,9 +8,12 @@ function listEntries(entries) {
+ export function readingQueue(entries, filter) {
+-  const queue = entries.filter(entry => !entry.done);
++  const queue = entries.filter(entry => {
++    if (filter === 'saved') return entry.saved;
++    return !entry.done;
++  });
+ 
+-  queue.sort((a, b) => a.title.localeCompare(b.title));
++  queue.sort((a, b) => b.updatedAt - a.updatedAt);
+   return queue;
+ }
+ 
+ export function label(entry) {
+   return entry.title;
+@@ -29,4 +32,5 @@ export function summarize(entries) {
+   return {
+     total: entries.length,
++    saved: entries.filter(entry => entry.saved).length,
+     finished: entries.filter(entry => entry.done).length,
+   };
+diff --git a/tests/queue.test.js b/tests/queue.test.js
+new file mode 100644
+--- /dev/null
++++ b/tests/queue.test.js
+@@ -0,0 +1,7 @@
++import { readingQueue } from '../src/store.js';
++
++test('saved queue includes finished bookmarks', () => {
++  const saved = { title: 'Paper trail', done: true, saved: true };
++  const found = readingQueue([saved], 'saved');
++  assert.deepEqual(found, [saved]);
++});
+diff --git a/docs/backlog.md b/docs/reading-list.md
+similarity index 100%
+rename from docs/backlog.md
+rename to docs/reading-list.md
+diff --git a/styles/list.css b/styles/list.css
+--- a/styles/list.css
++++ b/styles/list.css
+@@ -3,4 +3,5 @@
+ .reading-queue {
+   display: grid;
+-  gap: 1rem;
++  gap: 0.75rem;
++  align-content: start;
+ }

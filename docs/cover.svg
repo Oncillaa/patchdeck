@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="330" viewBox="0 0 1280 330" role="img" aria-labelledby="title desc">
+<title id="title">PatchDeck · Code review desk</title><desc id="desc">A midnight engineering field guide. A patch branches into two parallel blue and mint review lanes and resolves into a single checkpoint.</desc>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1b2533" stroke-width="1"/></pattern></defs>
+<rect width="1280" height="330" fill="#11161f"/><rect x="630" width="650" height="330" fill="url(#grid)"/><path d="M31 31H1248V299H31z" fill="none" stroke="#303b4b"/>
+<path d="M48 53h25m-13-12v25M1206 277h25m-12-12v24" stroke="#536379" fill="none"/>
+<g font-family="ui-monospace,monospace" font-size="12" fill="#9eb4d5" letter-spacing="2"><text x="84" y="69">ENGINEERING / FIELD TOOLS</text><text x="84" y="266">01  /  LOCAL-FIRST DIFF REVIEW</text></g>
+<text x="78" y="181" font-family="Arial,sans-serif" font-weight="700" font-size="89" letter-spacing="-6" fill="#edf1f8">PatchDeck<tspan fill="#91b5ff">.</tspan></text><text x="84" y="219" font-family="Arial,sans-serif" font-size="20" fill="#b1bed1">Read the patch. Record your decisions.</text>
+<g fill="none" stroke-width="4" stroke-linejoin="round"><path d="M667 162h82l55-61h132l63 62h157" stroke="#8eb2ff"/><path d="M749 162h55l47 48h125l48-47" stroke="#87c7ae"/><path d="M804 210h-42l-46-48" stroke="#806a72" stroke-dasharray="4 7"/></g>
+<g fill="#11161f" stroke="#b3c9f3" stroke-width="3"><circle cx="667" cy="162" r="7"/><circle cx="749" cy="162" r="7"/><circle cx="936" cy="101" r="7"/><circle cx="1024" cy="163" r="7"/><circle cx="1156" cy="163" r="7"/></g><g stroke="#98d4be" stroke-width="3" fill="#11161f"><circle cx="851" cy="210" r="7"/><circle cx="976" cy="210" r="7"/></g>
+<g font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5" fill="#a3b2c7"><text x="646" y="190">BASE</text><text x="805" y="83">UNIFIED</text><text x="852" y="241">CHANGES</text><text x="1124" y="190">REVIEW</text></g></svg>
