@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/cover.svg" alt="PatchDeck — локальный стол для ревью кода" width="100%"></p>
 
-**[Открыть приложение онлайн →](https://oncillaa.github.io/apps/patchdeck/)** · [Скачать](https://github.com/Oncillaa/patchdeck/releases)
+**[Открыть приложение онлайн →](https://oncillaa.github.io/apps/patchdeck/)** · [Скачать](https://github.com/Oncillaa/patchdeck/releases) · [Все 15 без установки](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
 
 # PatchDeck
 
