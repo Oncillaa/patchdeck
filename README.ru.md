@@ -1,5 +1,7 @@
 <p align="center"><img src="docs/cover.svg" alt="PatchDeck — локальный стол для ревью кода" width="100%"></p>
 
+**[Открыть приложение онлайн →](https://oncillaa.github.io/apps/patchdeck/)** · [Скачать](https://github.com/Oncillaa/patchdeck/releases)
+
 # PatchDeck
 
 **Разбери изменения, не открывая весь репозиторий.** Выбери патч, пройди по файлам и блокам, оставь замечания и скачай отчёт. Без аккаунта, сборки и внешних API.
