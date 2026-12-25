@@ -1,3 +1,5 @@
+![PatchDeck — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+
 <p align="center"><img src="docs/cover.svg" alt="PatchDeck: a local-first code review desk" width="100%"></p>
 
 **[Open the app online →](https://oncillaa.github.io/apps/patchdeck/)** · [Downloads](https://github.com/Oncillaa/patchdeck/releases) · [All 15 portable tools](https://github.com/Oncillaa/oncilla-offline-studio/releases/tag/v1.1.0)
