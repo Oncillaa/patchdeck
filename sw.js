@@ -1,10 +1,10 @@
 /* Bump the shell version whenever any listed runtime asset changes. */
 const base = new URL(self.registration.scope);
 const prefix = 'patchdeck-shell:' + base.pathname + ':';
-const bucket = prefix + '1.0.0-3';
+const bucket = prefix + '1.0.0-3-night-lab';
 const shellPath = [
   'index.html', 'manifest.webmanifest', 'docs/mark.svg', 'icons/192.png', 'icons/512.png',
-  'src/app.js', 'src/core.js', 'src/i18n.js', 'src/session.js', 'src/offline.js', 'src/demo.js', 'src/style.css',
+  'src/app.js', 'src/core.js', 'src/i18n.js', 'src/session.js', 'src/offline.js', 'src/demo.js', 'src/style.css','assets/rainline-hero.jpg','assets/rainline-loop.webp',
 ];
 const allowed = new Set(shellPath.map(path => new URL(path, base).href));
 const entry = new URL('index.html', base);

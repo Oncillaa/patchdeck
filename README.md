@@ -1,4 +1,4 @@
-![PatchDeck — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![PatchDeck · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 <p align="center"><img src="docs/cover.svg" alt="PatchDeck: a local-first code review desk" width="100%"></p>
 
